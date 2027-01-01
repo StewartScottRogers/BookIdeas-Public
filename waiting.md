@@ -36,8 +36,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 40. **Start Jig and Jiggy?** The type (Toolsmith's Handbook) and names are approved. Answer:
-  `yes, create Jig and Jiggy, and you set them up`
+- 40. **AgentJig and AgentJiggy** are approved; the setup proposal waits for your yes (Chief of Staff's work folder,
+  `2027-01-01 AgentJig and AgentJiggy proposal.md`). Answer: `approve the AgentJig proposal`
 
 ## Being chased
 
