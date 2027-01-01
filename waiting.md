@@ -58,8 +58,11 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
 
 - 32. **GitHub sign-in on the factory computer lacks the `workflow` permission**, so the backup cannot save unpushed edits
-  to test-workflow files (seen in a Surl working copy). In the Chief of Staff session type
+  to test-workflow files (seen in a Surl working copy). It also blocks Surl's protocols gap measurement (BL-3233). In the Chief of Staff session type
   `! gh auth refresh -h github.com -s workflow` and approve it in the browser.
+
+- 33. **Surl's first audit is done and its findings wait for your review** (Surl's rules give them to you).
+  In the Surl session type: `Show me the audit findings and your advice on each.`
 
 ## Being chased
 
