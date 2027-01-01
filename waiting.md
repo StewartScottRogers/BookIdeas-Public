@@ -38,6 +38,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   Business Development Manager, 2027-01-01; see the new book concepts report). `site/` files have uncommitted changes
   in ohreallymedia, so it may be in hand.
 
+- 26. **Website footer says "Copyright (c) 2026"** (legal wording, so yours). To the Chief of Staff: `Change the footer year to 2027.`
+
 ## Being chased
 
 - 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
