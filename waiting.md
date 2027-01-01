@@ -28,9 +28,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
 
 
-- 30. **ScOWLy `Book/LICENSE.txt` line 21** still says the recipes "will run" (licence wording, so yours). In the ScOWLy
-  session type: `Change line 21 of Book/LICENSE.txt to say the recipes run.`
-
 - 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
   ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
 
@@ -46,11 +43,12 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 30 (2027-01-01): ScOWLy's licence line says the recipes run.
 - 5, 11, 28, 29, 33 (2027-01-01): approved by Stewart and taken up by the sessions.
 - 7 (2027-01-01): Cmark stays private.
 - 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
 - 26 (2027-01-01): the website footer says 2027.
-- Sent to their sessions on Stewart's word, awaiting confirmation: 30, 31.
+- Sent to their sessions on Stewart's word, awaiting confirmation: 31.
 - 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
