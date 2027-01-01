@@ -36,7 +36,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 36. **Release ScOWL 0.4.0-preview.8?** Answer the Chief of Staff: `yes, release ScOWL 0.4.0-preview.8`
 - 37. **Release Surl v1.0.1?** It carries fixes that are in no release. Answer: `yes, release Surl v1.0.1`
 - 38. **A legal line for Snip's THIRD-PARTY-NOTICES.txt** (Snip BL-1047): "In Snip: snip fuzzy holds its table of
   characters of ambiguous East Asian width (for --ambidouble). Otherwise, in snip data and snip fuzzy (columns a
@@ -51,6 +50,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 36 (2027-01-01): Stewart approved releasing ScOWL 0.4.0-preview.8; sent down the chain.
 - 39 (2027-01-01): Stewart approved; rule 1 of Messages/README.md follows the chain of command.
 - 35 (2027-01-01): the chain of command is approved in all nine repositories.
 - 30 (2027-01-01): ScOWLy's licence line says the recipes run.
