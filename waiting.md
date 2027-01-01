@@ -36,6 +36,9 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
+- 35. **Surl's CLAUDE.md** needs your yes to carry the Defender-alert rule (it follows it already). In the Surl session
+  type: `yes, add the Defender alert rule to CLAUDE.md`
+
 ## Being chased
 
 - 27. Defender flags a Snip library: Stewart sent it to Microsoft on 2027-01-01. Waiting for Microsoft's answer; Snip
