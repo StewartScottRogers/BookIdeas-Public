@@ -40,7 +40,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 13. **ScOWL BL-009**: Stewart chose on 2026-12-29 to keep the rule. Only the move to Done is left, which ScOWL's script
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
 
-- 26. **Website footer says "Copyright (c) 2026"** (legal wording, so yours). To the Chief of Staff: `Change the footer year to 2027.`
 
 - 28. **Surl's GitHub listing** needs your own yes. In the Surl session type: `Yes, set the repository home page and topics as prepared.`
 
@@ -69,7 +68,8 @@ Nothing.
 
 - 7 (2027-01-01): Cmark stays private.
 - 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
-- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 26, 27, 28, 29, 30, 31, 33.
+- 26 (2027-01-01): the website footer says 2027.
+- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 27, 28, 29, 30, 31, 33.
 - 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
