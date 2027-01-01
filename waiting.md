@@ -66,12 +66,12 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Being chased
 
-- 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
-- 23. ScOWL-Nest and ScOWL-Wisdom: sub-agents approved on 2026-12-31 are not added. Sent to ScOWLy, 00:56.
-- 24. Surl: CI on `master` failed (run 53092399950, one HTTP/3 WebSocket test). Surl is fixing it (BL-3230).
+Nothing.
+
 
 ## Closed
 
+- 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
   and preview.10 is the same code. Nothing to approve. What is left of BL-1039 is the listing, which is item 1.
