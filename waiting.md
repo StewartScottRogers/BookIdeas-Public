@@ -36,11 +36,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 38. **A legal line for Snip's THIRD-PARTY-NOTICES.txt** (Snip BL-1047): "In Snip: snip fuzzy holds its table of
-  characters of ambiguous East Asian width (for --ambidouble). Otherwise, in snip data and snip fuzzy (columns a
-  character takes), none of its code or tables were found in Snip; no record says whether its source was read for that."
-  Answer: `yes, add the Snip notices line`
-
 ## Being chased
 
 - 27. Defender flags a Snip library: Stewart sent it to Microsoft on 2027-01-01. Waiting for Microsoft's answer; Snip
@@ -49,6 +44,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 38 (2027-01-01): Stewart approved the Snip notices line; sent down the chain.
 - 37 (2027-01-01): Stewart approved releasing Surl v1.0.1; sent down the chain.
 - 36 (2027-01-01): Stewart approved releasing ScOWL 0.4.0-preview.8; sent down the chain.
 - 39 (2027-01-01): Stewart approved; rule 1 of Messages/README.md follows the chain of command.
