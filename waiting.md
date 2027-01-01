@@ -36,8 +36,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 40. **Jig and Jiggy** (names chosen): a new book type beside the cookbook (proposed: Workshop Manual), and whether the
-  Chief of Staff does their setup, backup and listing. Answer: `approve Workshop Manual, yes to setup`, or name another.
+- 40. **Start Jig and Jiggy?** The type (Toolsmith's Handbook) and names are approved. Answer:
+  `yes, create Jig and Jiggy, and you set them up`
 
 ## Being chased
 
