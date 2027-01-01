@@ -22,12 +22,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 3. **Whether to start a new cookbook, which one, and its name.** Advised: database roles and grants worked out from what
    the tests run. Report: `work/Publishing Business Development Manager/2027-01-01 new book concepts.md`.
    - To go ahead, type to the Chief of Staff: `start the database roles cookbook, named <name>`
-5. **ScOWL BL-011, sign the programs.** Costs money and needs identity checks. Advised: not yet.
-   - In the ScOWL session, type: `Move BL-011 to Deferred; no signing certificates for now.`
-11. **Running macOS jobs less often** (fewer checks, so it is yours). Advised: yes to all three.
-    - Surl session: `Yes, run the osx-x64 release dry run only when release or build files change.`
-    - ScOWLy session: `Yes, run the macOS job only for the run before a release.`
-    - ScOWL-Nest session: `Yes, run the five macOS jobs only for version tags and manual runs.`
 22. **Surly: your foreword and commit signing.** The foreword file is empty and recent commits are unsigned.
     - Write the foreword below the line in Surly `Book/front-matter/foreword.adoc`.
     - Run the two signing commands in Surly `Book/build/README.md`.
@@ -41,19 +35,11 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
 
 
-- 28. **Surl's GitHub listing** needs your own yes. In the Surl session type: `Yes, set the repository home page and topics as prepared.`
-
-- 29. **ScOWL BL-010** (try the sample on AdventureWorks) needs your own word; ScOWL declined the Chief of Staff's. In the
-  ScOWL session type: `BL-010 may use ScOWL-Nest's database.`
-
 - 30. **ScOWLy `Book/LICENSE.txt` line 21** still says the recipes "will run" (licence wording, so yours). In the ScOWLy
   session type: `Change line 21 of Book/LICENSE.txt to say the recipes run.`
 
 - 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
   ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
-
-- 33. **Surl's first audit is done and its findings wait for your review** (Surl's rules give them to you).
-  In the Surl session type: `Show me the audit findings and your advice on each.`
 
 - 34. **Snip's next command** (a new command is yours). Advised: an archive command that lists a zip or tar and reads one
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
@@ -66,6 +52,7 @@ Nothing.
 
 ## Closed
 
+- 5, 11, 28, 29, 33 (2027-01-01): approved by Stewart and taken up by the sessions.
 - 7 (2027-01-01): Cmark stays private.
 - 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
 - 26 (2027-01-01): the website footer says 2027.
