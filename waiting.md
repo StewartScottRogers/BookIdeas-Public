@@ -24,8 +24,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
    - To go ahead, type to the Chief of Staff: `start the database roles cookbook, named <name>`
 5. **ScOWL BL-011, sign the programs.** Costs money and needs identity checks. Advised: not yet.
    - In the ScOWL session, type: `Move BL-011 to Deferred; no signing certificates for now.`
-7. **Cmark: publish it, and under what licence?** Keeping it private costs nothing.
-   - To the Chief of Staff: `Keep Cmark private.` or `Publish Cmark under the MIT licence.`
 11. **Running macOS jobs less often** (fewer checks, so it is yours). Advised: yes to all three.
     - Surl session: `Yes, run the osx-x64 release dry run only when release or build files change.`
     - ScOWLy session: `Yes, run the macOS job only for the run before a release.`
@@ -55,10 +53,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
   ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
 
-- 32. **GitHub sign-in on the factory computer lacks the `workflow` permission**, so the backup cannot save unpushed edits
-  to test-workflow files (seen in a Surl working copy). It also blocks Surl's protocols gap measurement (BL-3233). In the Chief of Staff session type
-  `! gh auth refresh -h github.com -s workflow` and approve it in the browser.
-
 - 33. **Surl's first audit is done and its findings wait for your review** (Surl's rules give them to you).
   In the Surl session type: `Show me the audit findings and your advice on each.`
 
@@ -73,6 +67,9 @@ Nothing.
 
 ## Closed
 
+- 7 (2027-01-01): Cmark stays private.
+- 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
+- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 26, 27, 28, 29, 30, 31, 33.
 - 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
