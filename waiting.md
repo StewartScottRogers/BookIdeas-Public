@@ -56,7 +56,7 @@ Nothing.
 - 7 (2027-01-01): Cmark stays private.
 - 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
 - 26 (2027-01-01): the website footer says 2027.
-- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 28, 29, 30, 31, 33.
+- Sent to their sessions on Stewart's word, awaiting confirmation: 30, 31.
 - 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
