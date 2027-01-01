@@ -6,6 +6,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 ## Waiting for Stewart
 
 1. **nuget.org is not listing three Snip packages** (`Snippy.Snip.Api`, `Snippy.Snip.win-x64`, `Snippy.Snip.win-arm64`),
+   Update 2027-01-01: `win-x64` preview.10 is now listed; the other two are not.
    so the Snippy Cookbook stays on preview.6. Only the package owner can see why.
    - Open https://www.nuget.org/account/Packages (your sign-in) and select one of the three.
    - Then type to the Chief of Staff: `nuget says: <the status or error shown for preview.10>`
