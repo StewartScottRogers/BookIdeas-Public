@@ -48,6 +48,9 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 - 28. **Surl's GitHub listing** needs your own yes. In the Surl session type: `Yes, set the repository home page and topics as prepared.`
 
+- 29. **ScOWL BL-010** (try the sample on AdventureWorks) needs your own word; ScOWL declined the Chief of Staff's. In the
+  ScOWL session type: `BL-010 may use ScOWL-Nest's database.`
+
 ## Being chased
 
 - 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
