@@ -36,8 +36,9 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 35. **Surl's CLAUDE.md** needs your yes to carry the Defender-alert rule (it follows it already). In the Surl session
-  type: `yes, add the Defender alert rule to CLAUDE.md`
+- 35. **Chain of command in the rule files.** Paste in the Surly, Curl, Surl, Snippy, Snip, ScOWL-Nest and ScOWL-Wisdom
+  sessions: `Yes, I approve the chain of command of 2027-01-01 and the Defender alert rule: put both in your rule file,
+  replacing the lines that say otherwise.` (ScOWLy and ScOWL have not answered yet.)
 
 ## Being chased
 
