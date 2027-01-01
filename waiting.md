@@ -29,9 +29,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
 
 
-- 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
-  ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
-
 - 34. **Snip's next command** (a new command is yours). Advised: an archive command that lists a zip or tar and reads one
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
@@ -47,6 +44,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 31 (2027-01-01): Stewart approved releasing ScOWL preview.8.
 - 2027-01-01: Stewart approved making Surl's two macOS jobs required checks; sent down the chain.
 - 40 (2027-01-01): AgentJig.Claude and AgentJiggy.Claude approved and created; Stewart directs them.
 - 38 (2027-01-01): Stewart approved the Snip notices line; sent down the chain.
