@@ -5,13 +5,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Waiting for Stewart
 
-- 27. **URGENT: Windows Defender flags a library in published Snip packages** as `Trojan:MSIL/FormBook.CD!MTB`
-  (`Snip.Csvkit.Sqlite.UnitLibrary.dll`, in `Snippy.Snip.Api` and some Windows packages). Likely a false positive, not
-  proven; probably why nuget.org does not list them (item 1). The book carries a warning. Defender on the factory computer now blocks the preview.6 library too.
-  Task: Snip BL-1045.
-  - Microsoft's form needs your sign-in and a CAPTCHA. Open https://www.microsoft.com/en-us/wdsi/filesubmission and
-    follow `work/Chief of Staff/2027-01-01 Defender false positive form.md`, which has the files and the text.
-
 1. **nuget.org is not listing three Snip packages** (`Snippy.Snip.Api`, `Snippy.Snip.win-x64`, `Snippy.Snip.win-arm64`),
    so the Snippy Cookbook stays on preview.6. Only the package owner can see why.
    - Open https://www.nuget.org/account/Packages (your sign-in) and select one of the three.
@@ -47,7 +40,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Being chased
 
-Nothing.
+- 27. Defender flags a Snip library: Stewart sent it to Microsoft on 2027-01-01. Waiting for Microsoft's answer; Snip
+  BL-1045.
 
 
 ## Closed
