@@ -5,6 +5,12 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Waiting for Stewart
 
+- 27. **URGENT: Windows Defender flags a library in published Snip packages** as `Trojan:MSIL/FormBook.CD!MTB`
+  (`Snip.Csvkit.Sqlite.UnitLibrary.dll`, in `Snippy.Snip.Api` and some Windows packages). Likely a false positive, not
+  proven; probably why nuget.org does not list them (item 1). The book carries a warning. Task: Snip BL-1045.
+  - Submit the file yourself at https://www.microsoft.com/en-us/wdsi/filesubmission (your account), or type to the
+    Chief of Staff: `submit the flagged file to Microsoft`
+
 1. **nuget.org is not listing three Snip packages** (`Snippy.Snip.Api`, `Snippy.Snip.win-x64`, `Snippy.Snip.win-arm64`),
    so the Snippy Cookbook stays on preview.6. Only the package owner can see why.
    - Open https://www.nuget.org/account/Packages (your sign-in) and select one of the three.
@@ -39,6 +45,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   in ohreallymedia, so it may be in hand.
 
 - 26. **Website footer says "Copyright (c) 2026"** (legal wording, so yours). To the Chief of Staff: `Change the footer year to 2027.`
+
+- 28. **Surl's GitHub listing** needs your own yes. In the Surl session type: `Yes, set the repository home page and topics as prepared.`
 
 ## Being chased
 
