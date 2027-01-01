@@ -1,6 +1,6 @@
 # Proposal: an Engineering Manager for the Jigs and Jiggys
 
-2027-01-01. Status: **waiting for Stewart**. Nothing here is set up.
+2027-01-01. Status: **approved by Stewart, 2027-01-01** ("approve the Engineering Manager with the AgentJig repository").
 
 ## The job
 Title: **Engineering Manager**. Stands between Stewart and the four AgentJig and AgentJiggy sessions.
