@@ -36,8 +36,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 40. **AgentJig and AgentJiggy** are approved; the setup proposal waits for your yes (Chief of Staff's work folder,
-  `2027-01-01 AgentJig and AgentJiggy proposal.md`). Answer: `approve the AgentJig proposal`
 
 ## Being chased
 
@@ -47,6 +45,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 40 (2027-01-01): AgentJig.Claude and AgentJiggy.Claude approved and created; Stewart directs them.
 - 38 (2027-01-01): Stewart approved the Snip notices line; sent down the chain.
 - 37 (2027-01-01): Stewart approved releasing Surl v1.0.1; sent down the chain.
 - 36 (2027-01-01): Stewart approved releasing ScOWL 0.4.0-preview.8; sent down the chain.

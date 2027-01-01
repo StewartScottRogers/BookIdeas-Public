@@ -1,4 +1,4 @@
-# AgentJig and AgentJiggy: how they will be set up (proposal, awaiting Stewart)
+# AgentJig and AgentJiggy: how they will be set up (approved by Stewart, 2027-01-01)
 
 Stewart, 2027-01-01: "yes, create AgentJig and AgentJiggy", with a proposal to approve, and the work to be used in the dark factory.
 
@@ -18,3 +18,5 @@ and a removal step, tested before rollout. None loosens a permission or gate wit
 
 ## Stewart's
 Releases, licence wording, DNS for agentjiggy-claude.ohreallymedia.com, sign-ins, keys and anything billable.
+
+Stewart on approval: "Make sure that messaging is set up with the Chief of Staff. The Chief of Staff must always be informed, and can question, but I will always direct from within the repos."
