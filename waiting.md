@@ -64,6 +64,10 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 33. **Surl's first audit is done and its findings wait for your review** (Surl's rules give them to you).
   In the Surl session type: `Show me the audit findings and your advice on each.`
 
+- 34. **Snip's next command** (a new command is yours). Advised: an archive command that lists a zip or tar and reads one
+  file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
+  To the Chief of Staff: `Build the archive command.` or `No new command yet.`
+
 ## Being chased
 
 Nothing.
