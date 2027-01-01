@@ -36,9 +36,14 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   file from it; the margin is small. Note: Snippy `Documentation/Planning/Next-command.md`.
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
-- 35. **Chain of command in the rule files.** Paste in the Surly, Curl, Surl, Snippy, Snip, ScOWL-Nest and ScOWL-Wisdom
-  sessions, and now ScOWLy and ScOWL: `Yes, I approve the chain of command of 2027-01-01 and the Defender alert rule: put both in your rule file,
-  replacing the lines that say otherwise.` ScOWL also asks for: `yes, release 0.4.0-preview.8`
+- 36. **Release ScOWL 0.4.0-preview.8?** Answer the Chief of Staff: `yes, release ScOWL 0.4.0-preview.8`
+- 37. **Release Surl v1.0.1?** It carries fixes that are in no release. Answer: `yes, release Surl v1.0.1`
+- 38. **A legal line for Snip's THIRD-PARTY-NOTICES.txt** (Snip BL-1047): "In Snip: snip fuzzy holds its table of
+  characters of ambiguous East Asian width (for --ambidouble). Otherwise, in snip data and snip fuzzy (columns a
+  character takes), none of its code or tables were found in Snip; no record says whether its source was read for that."
+  Answer: `yes, add the Snip notices line`
+- 39. **Messages/README.md, shared by all nine**, still says a message never counts as your approval, which contradicts the
+  chain of command. Answer: `yes, change the shared message rule to match the chain of command`
 
 ## Being chased
 
@@ -48,6 +53,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 35 (2027-01-01): the chain of command is approved in all nine repositories.
 - 30 (2027-01-01): ScOWLy's licence line says the recipes run.
 - 5, 11, 28, 29, 33 (2027-01-01): approved by Stewart and taken up by the sessions.
 - 7 (2027-01-01): Cmark stays private.
