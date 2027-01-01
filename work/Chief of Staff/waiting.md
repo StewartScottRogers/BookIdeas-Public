@@ -14,3 +14,6 @@
 4. **ScOWL accepted six audit findings** as work, on the strength of the 2027-01-01 work order (its files say
    "proposed" waits for you). Nothing to do unless you disagree: `reverse the ScOWL findings`
 5. **ScOWL tasks only you can unblock:** BL-010 (name a server or allow a download) and BL-011 (money).
+6. **Release of the audited `snip diff`** (Snip BL-1039; a numbered release is yours). preview.8 carried it before its
+   audit. Check first whether a later preview already covers it.
+   - To approve, type to the Chief of Staff: `release snip diff as the next preview`
