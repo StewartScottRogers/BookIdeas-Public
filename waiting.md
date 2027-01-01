@@ -41,9 +41,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   `BL-010: use ScOWL-Nest's sqlserver/adventureworks database. You may download what it needs.`
 - 13. **ScOWL BL-009**: Stewart chose on 2026-12-29 to keep the rule. Only the move to Done is left, which ScOWL's script
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
-- 25. **The website's idea lists are out of date**, and one "no tool found" claim is wrong (added by the Publishing
-  Business Development Manager, 2027-01-01; see the new book concepts report). `site/` files have uncommitted changes
-  in ohreallymedia, so it may be in hand.
 
 - 26. **Website footer says "Copyright (c) 2026"** (legal wording, so yours). To the Chief of Staff: `Change the footer year to 2027.`
 
