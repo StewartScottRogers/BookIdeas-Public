@@ -103,4 +103,70 @@ To know before choosing:
 - The lettering on the sheet is ordinary type with the covers' crayon wobble, standing in for the hand-drawn crayon
   letters a real cover uses.
 
+## 5. Second look at the video, and the mechanical portraits (later on 2027-01-01)
+
+Stewart then asked for "just a pig head and sholder but mechanical in nature like the url I gave you", and to look
+around for screenshots of the pigs in the video. Sections 1 to 4 above stand as the record of the first round.
+
+### What I saw this time
+
+All from YouTube's own public picture addresses for the video. Nothing was signed in to and the video was not
+downloaded. The pictures are in the session scratchpad only, in no repository.
+
+- **Storyboard sheets.** The video page lists the small preview frames the player shows when you drag along the
+  timeline: 121 frames, one every two seconds, 320x180 each, on 14 sheets of nine. I downloaded all 14 and looked at
+  nine of them (sheets 1 to 5, 7, 9, 11 and 13, about 80 frames). Sheets 6, 8, 10, 12 and 14 I did not open.
+- **Larger stills.** The cover picture and auto still 3 at 1280x720. Auto stills 1 and 2 I saw only at 480x360.
+  YouTube also answers for other sizes of the same four pictures; they show nothing new.
+
+What the pig is made of, from those frames:
+- **Plating:** glossy bubble-gum pink enamel in large curved plates, with fine seams and small rivets or speckles,
+  strong white highlights. Pink ears of the same stuff, soft in shape.
+- **Chrome:** polished steel cuffs at the trotters (stepped cones), ringed joints at the shoulders and knees, a ribbed
+  dark neck, chrome headphone cups with a leather band in the dance scenes, a coiled wire tail.
+- **Eyes:** one wide black glass visor across the face; behind it two rings of cyan light made of dots, which change
+  shape (rings, arcs when it smiles, flat when asleep). Cyan-lit round ports at the neck and on the headphone cups.
+- **Marks:** an orange five-pointed star on the forehead (the singer wears the same star, and it is on the record
+  labels). In the car scene a pig wears a peaked chauffeur's cap.
+- **Build and scale:** piglet-sized, held in one hand; round head, short round snout of pink enamel with two dark
+  nostrils, a cheerful open mouth.
+- **Colours of the whole film:** pink, cyan, chrome, orange, deep red, against warm barn wood and sunset.
+- **Scenes seen:** the barn door with banjo; a line of pigs on a factory bench under robot arms pressing records; a
+  pink car with a pig at the wheel; a wash with foam and a rubber duck; a record deck the pig rides; a disco stage with
+  a crowd of pigs and the pig playing banjo; fireworks over the barn with winged pigs flying.
+
+### What I still could not see
+
+- The video in motion, and its sound.
+- Five of the 14 storyboard sheets (not opened), and anything between the two-second frames.
+- The channel's other 14 videos and their pictures: I listed their ids from the public channel page and did not open
+  them.
+- Any other site's stills of this pig: one web search found writing about "slopcore" and about the singer character,
+  and nothing about this video or its pig. That search reported the singer is a fan-made character with her own site
+  and makers; I did not verify that, and it does not change the licence position in section 1.
+
+### The three portraits
+
+| | File | Idea | Colours |
+|---|---|---|---|
+| A | `head-a.svg` | Enamel and chrome, from the front: round riveted head, two separate chrome camera lenses with amber irises under small lids, a chrome-rimmed snout plate, a three-ring neck, plated shoulders with a vent | pink enamel, chrome, amber |
+| B | `head-b.svg` | Polished steel with enamel trim, in profile like a head on a coin: one big lens, a steel snout with an enamel end cap, a hinged jaw, a ribbed neck, a gauge on the chest | steel, pink enamel, raspberry |
+| C | `head-c.svg` | Faceted black plate: eight flat plates, level raspberry brow plates, lamp eyes, a bolted enamel snout block, a speaker-grille mouth, a neck of pistons. Black-bodied like the gila monster, chihuahua and owl, and as unimpressed as they are | ink, pink enamel, raspberry, chrome |
+
+`heads.png` shows each on a Claude cover, with the name Piggy.Claude on a plain band under the portrait.
+
+What was taken from the video and what was not:
+- Taken, as a feel: glossy enamel plating with seams and rivets, polished chrome, lens eyes, a ribbed neck.
+- Not taken: the black visor with cyan ring eyes, the forehead star, the headphones, the coiled tail, the cyan ports,
+  the cap, the piglet's proportions and smile. No portrait has that set, and none has the visor, star or headphones
+  at all. A is the nearest in feel because it is pink enamel and chrome from the front; its eyes are two separate
+  amber lenses, not a visor.
+- Whether "near in feel" is near enough to matter in law is not the Artist's to judge.
+
+### Accent colour proposed for the Toolsmith's Handbooks
+
+**Raspberry, `#C73E6E`.** It is none of the cookbooks' colours (Surly orange `#E8752A`, Snippy teal `#2E8B8B`, ScOWLy
+violet `#8B80E0`), it belongs to a pig, and sand lettering reads on it. It is used on the preview for the rule under
+the title panel, the name band and the imprint line. A proposal only.
+
 — Artist, Oh Really Media
