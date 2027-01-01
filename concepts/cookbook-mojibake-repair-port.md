@@ -1,7 +1,11 @@
 # A C# port of ftfy, and repairing and preventing garbled text
-Status: Recommended, rank 3
+Status: Rejected
 Category: Coding Cookbooks
 Recorded: 2026-12-31 by the Cookbook Acquisitions Editor. Working description, not a title; names are Stewart's.
+
+## Rejected 2027-01-01 (was rank 3): the port exists
+
+Mojibake.NET, https://github.com/IsraelIyonsi/Mojibake.NET , NuGet package Mojibake 0.2.0 (MIT; package file and README read; repository created 2026-08-06), ports ftfy 6.3.1's encoding repair to .NET, with explanations, and reports parity tests against ftfy. Yesterday's single web search missed it; the NuGet search found it at once. What is left (ftfy's other fixers and its command) is too little for a new tool. Would revive it: that package abandoned with a fault users need fixed. ftfy's LICENSE.txt was read again: Apache 2.0.
 
 ## Software
 

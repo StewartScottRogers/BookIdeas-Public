@@ -1,7 +1,15 @@
 # A side-by-side runner, and how to prove a rewrite behaves like the original
-Status: Recommended, rank 1
+Status: Held
 Category: Coding Cookbooks
 Recorded: 2026-12-31 by the Cookbook Acquisitions Editor. Working description, not a title; names are Stewart's.
+
+## Held 2027-01-01 (was rank 1)
+
+The rival check that was missing is done, and most of the promise exists. behave, https://github.com/emirmrkaljevic/behave (README and usage page read; MIT; version 0.1), records a command's output, exit code, files written, permissions and times, replays them against another program, and has built-in normalisers; its author reports using it on real rewrites. Scrut (MIT, README read) tests a command against written expectations. difftest (MIT, README read) runs two programs side by side on output and exit code only.
+
+What was not seen in behave: a list of accepted differences that fails when a line goes stale, and expected differences per platform. That is too little to justify a new tool and book.
+
+Would revive it: a need from our own ports that behave cannot meet, shown by trying behave on one Curl or Snip case. The outline's 25 problems remain good material. Related bank ideas testing-15 and formats-113 are held with it.
 
 ## Software
 

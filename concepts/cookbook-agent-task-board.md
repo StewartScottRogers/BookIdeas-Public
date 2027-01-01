@@ -1,5 +1,5 @@
 # A small task board for unattended agents, and running them in lanes
-Status: Recommended, rank 4
+Status: Held
 Category: Coding Cookbooks
 Recorded: 2026-12-31 by the Cookbook Acquisitions Editor. Working description, not a title; names are Stewart's.
 
@@ -46,3 +46,6 @@ beads licence field; Surly/Factory/README.md; DarkFactory file list; one web sea
 ## Not checked
 
 Rival tools' features; whether our scripts run elsewhere; how much Stewart will show; demand.
+
+## 2027-01-01
+Held (was rank 4): five stronger candidates passed screening, and this one is crowded and dates fast. Not researched again.

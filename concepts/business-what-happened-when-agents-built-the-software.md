@@ -28,3 +28,27 @@ One web search for a "dark factory" book found essays, blogs and curated lists, 
 Demand; what the logs actually contain; how much of the history is fit to publish.
 
 Rank note (2026-12-31, Cookbook Acquisitions Editor): moved from 3 to 6 when the cookbooks were re-ranked. The new software rule applies to cookbooks only; its place among books is the Publishing Business Development Manager's to change.
+
+## Update 2027-01-01 (Publishing Business Development Manager)
+
+### Evidence recounted
+- Commits in local checkouts on 2027-01-01: Curl 25,846, Surl 10,750, Snip 3,536, ScOWL 132, ScOWL-Nest 57, ScOWL-Wisdom 43. All six repositories are public (checked with `gh repo view`), so a reader can open the records.
+- Curl `Gap/Findings/`: 161 finding files besides the template; 160 carry the status closed, 56 are marked as regressions, and 114 are in the area "behaviour". A finding is a recorded difference from the original, not a measure of quality.
+- Curl has 1,909 files under `Documentation/Planning/Decisions/` and 1,339 under `Audit/`; Snip 459 and 116; Surl 255 and 19 (file counts, contents not read).
+
+### Narrowing
+Build the account around defects: what agents got wrong, how it was caught, and what the check was. That gives every chapter a record to cite and makes it less like company promotion.
+
+### Outline to first-level headings (test 8)
+1. What was asked for, and what "done" was taken to mean
+2. The checks: comparing with the original
+3. Differences that were found (from the finding records)
+4. Things that broke again (the regressions)
+5. Decisions written down, and decisions left to the person
+6. When the factory stopped: parked and blocked work
+7. What the records cannot show
+
+Test before writing: three finding records told in full (for example GF-0002, connection reuse, whose record gives evidence, cause and re-measurements). If they do not make readable accounts, drop the book.
+
+### Rivals checked again
+One more web search, for a book cataloguing defects in agent-written code: papers and blogs (for example https://arxiv.org/html/2603.06847 ), no book seen. Contents not read; not proof none exists.

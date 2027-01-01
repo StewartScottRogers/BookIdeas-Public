@@ -9,3 +9,5 @@
 
 ## Method that worked
 Read the site catalog and repository READMEs first; one search per concept for rivals; record rejects in short files.
+
+- When a concept's standing changes, report which website lines it makes wrong. (Approved 2027-01-01.)
