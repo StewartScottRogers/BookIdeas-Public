@@ -7,7 +7,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 - 27. **URGENT: Windows Defender flags a library in published Snip packages** as `Trojan:MSIL/FormBook.CD!MTB`
   (`Snip.Csvkit.Sqlite.UnitLibrary.dll`, in `Snippy.Snip.Api` and some Windows packages). Likely a false positive, not
-  proven; probably why nuget.org does not list them (item 1). The book carries a warning. Task: Snip BL-1045.
+  proven; probably why nuget.org does not list them (item 1). The book carries a warning. Defender on the factory computer now blocks the preview.6 library too.
+  Task: Snip BL-1045.
   - Submit the file yourself at https://www.microsoft.com/en-us/wdsi/filesubmission (your account), or type to the
     Chief of Staff: `submit the flagged file to Microsoft`
 
