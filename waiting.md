@@ -37,6 +37,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
 
+- 41. **AgentJig go-ahead.** In each of the AgentJig.Claude and AgentJiggy.Claude sessions type: `build it now`
+
 ## Being chased
 
 - 27. Defender flags a Snip library: Stewart sent it to Microsoft on 2027-01-01. Waiting for Microsoft's answer; Snip
@@ -45,6 +47,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 2027-01-01: Stewart approved making Surl's two macOS jobs required checks; sent down the chain.
 - 40 (2027-01-01): AgentJig.Claude and AgentJiggy.Claude approved and created; Stewart directs them.
 - 38 (2027-01-01): Stewart approved the Snip notices line; sent down the chain.
 - 37 (2027-01-01): Stewart approved releasing Surl v1.0.1; sent down the chain.
