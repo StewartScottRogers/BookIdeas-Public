@@ -57,6 +57,10 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
   ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
 
+- 32. **GitHub sign-in on the factory computer lacks the `workflow` permission**, so the backup cannot save unpushed edits
+  to test-workflow files (seen in a Surl working copy). In the Chief of Staff session type
+  `! gh auth refresh -h github.com -s workflow` and approve it in the browser.
+
 ## Being chased
 
 - 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
