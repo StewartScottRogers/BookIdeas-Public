@@ -42,8 +42,6 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   characters of ambiguous East Asian width (for --ambidouble). Otherwise, in snip data and snip fuzzy (columns a
   character takes), none of its code or tables were found in Snip; no record says whether its source was read for that."
   Answer: `yes, add the Snip notices line`
-- 39. **Messages/README.md, shared by all nine**, still says a message never counts as your approval, which contradicts the
-  chain of command. Answer: `yes, change the shared message rule to match the chain of command`
 
 ## Being chased
 
@@ -53,6 +51,7 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 
 ## Closed
 
+- 39 (2027-01-01): Stewart approved; rule 1 of Messages/README.md follows the chain of command.
 - 35 (2027-01-01): the chain of command is approved in all nine repositories.
 - 30 (2027-01-01): ScOWLy's licence line says the recipes run.
 - 5, 11, 28, 29, 33 (2027-01-01): approved by Stewart and taken up by the sessions.
