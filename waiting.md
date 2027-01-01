@@ -9,8 +9,8 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   (`Snip.Csvkit.Sqlite.UnitLibrary.dll`, in `Snippy.Snip.Api` and some Windows packages). Likely a false positive, not
   proven; probably why nuget.org does not list them (item 1). The book carries a warning. Defender on the factory computer now blocks the preview.6 library too.
   Task: Snip BL-1045.
-  - Submit the file yourself at https://www.microsoft.com/en-us/wdsi/filesubmission (your account), or type to the
-    Chief of Staff: `submit the flagged file to Microsoft`
+  - Microsoft's form needs your sign-in and a CAPTCHA. Open https://www.microsoft.com/en-us/wdsi/filesubmission and
+    follow `work/Chief of Staff/2027-01-01 Defender false positive form.md`, which has the files and the text.
 
 1. **nuget.org is not listing three Snip packages** (`Snippy.Snip.Api`, `Snippy.Snip.win-x64`, `Snippy.Snip.win-arm64`),
    so the Snippy Cookbook stays on preview.6. Only the package owner can see why.
@@ -69,7 +69,7 @@ Nothing.
 - 7 (2027-01-01): Cmark stays private.
 - 32 (2027-01-01): the GitHub sign-in has the `workflow` permission.
 - 26 (2027-01-01): the website footer says 2027.
-- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 27, 28, 29, 30, 31, 33.
+- Sent to their sessions on Stewart's word, awaiting confirmation: 5, 11, 28, 29, 30, 31, 33.
 - 14, 23, 24 (2027-01-01): Curl filed Surl's port entries; ScOWL-Nest and ScOWL-Wisdom added sub-agents; Surl's CI fixed.
 - 4. ScOWL's six findings: accepting them is not reserved to Stewart. ScOWL filed them (pull request 78).
 - 6. Release of the audited `snip diff`: preview.9 (2026-12-31 13:16) already carries the audit's fixes (BL-1041),
