@@ -51,6 +51,9 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 29. **ScOWL BL-010** (try the sample on AdventureWorks) needs your own word; ScOWL declined the Chief of Staff's. In the
   ScOWL session type: `BL-010 may use ScOWL-Nest's database.`
 
+- 30. **ScOWLy `Book/LICENSE.txt` line 21** still says the recipes "will run" (licence wording, so yours). In the ScOWLy
+  session type: `Change line 21 of Book/LICENSE.txt to say the recipes run.`
+
 ## Being chased
 
 - 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
