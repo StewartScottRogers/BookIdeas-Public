@@ -54,6 +54,9 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
 - 30. **ScOWLy `Book/LICENSE.txt` line 21** still says the recipes "will run" (licence wording, so yours). In the ScOWLy
   session type: `Change line 21 of Book/LICENSE.txt to say the recipes run.`
 
+- 31. **A ScOWL release** is yours. A MariaDB and MySQL fault (BL-057) is fixed on `master` but unreleased, and
+  ScOWL-Wisdom's tests on those wait for it. In the ScOWL session type: `Release the next ScOWL preview.`
+
 ## Being chased
 
 - 14. Curl: Surl's port entries 30 to 41 are not filed, and Curl's board is empty. Sent to Surly, 00:55.
