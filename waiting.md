@@ -20,11 +20,13 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
     - Write the foreword below the line in Surly `Book/front-matter/foreword.adoc`.
     - Run the two signing commands in Surly `Book/build/README.md`.
 
+42. **The approval desk** (money, administrator installs, safety checks). Advised: a FIDO2 security key. Choices in
+    ohreallymedia `Engineering/waiting-for-Stewart.md`, item 1.
+43. **Send the outreach drafts** in ohreallymedia `Outreach/drafts/`: Surly press release, five pitches (Software Testing
+    Weekly by 2027-01-12), Open Library and dev.to updates, the MCP listing claim.
+
 ## For the Chief of Staff
 
-- 5 (part). **ScOWL BL-010**: it needs only a server or a download, which `CLAUDE.md` does not reserve to Stewart.
-  ScOWL-Nest is preparing `sqlserver/adventureworks` now. ScOWL may still want Stewart's own words:
-  `BL-010: use ScOWL-Nest's sqlserver/adventureworks database. You may download what it needs.`
 - 13. **ScOWL BL-009**: Stewart chose on 2026-12-29 to keep the rule. Only the move to Done is left, which ScOWL's script
   does not let Claude do. To be moved by Stewart, or the script changed with their say-so.
 
@@ -34,15 +36,15 @@ Numbers 1 to 6 are those of `work/Chief of Staff/waiting.md`; older items keep t
   To the Chief of Staff: `Build the archive command.` or `No new command yet.`
 
 
-- 41. **AgentJig go-ahead.** In each of the AgentJig.Claude and AgentJiggy.Claude sessions type: `build it now`
-
 ## Being chased
 
 - 27. Defender flags a Snip library: Stewart sent it to Microsoft on 2027-01-01. Waiting for Microsoft's answer; Snip
-  BL-1045.
+  BL-1045. v0.1.0-preview.11 with the fix is tagged; its release run is queued for runners.
 
 
 ## Closed
+
+- 2027-01-01 evening: 41 (the Jig sessions are building); ScOWL BL-010 is Done.
 
 - 31 (2027-01-01): Stewart approved releasing ScOWL preview.8.
 - 2027-01-01: Stewart approved making Surl's two macOS jobs required checks; sent down the chain.
