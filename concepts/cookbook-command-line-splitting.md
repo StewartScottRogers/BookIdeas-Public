@@ -52,3 +52,24 @@ Readers can pass a list of arguments to a process and avoid much of the problem.
 Books on shells; libraries in other languages (shlex, mslex) beyond their names; demand.
 
 Rescored: demand 5 to 3 (no evidence for "very many, weekly").
+
+## Checked again 2027-01-01 (package registries): narrower than first recorded
+
+- winquote, https://github.com/pollenjp/winquote (crates.io README read; 0.1.1): builds command lines for the C runtime, cmd.exe and PowerShell, and refuses what it cannot guarantee. The building half exists for Rust on Windows.
+- @ac-kit/shell-syntax (npm, description only; BSD-3-Clause): quoting per shell dialect. neotales-args (crates.io README read): splits and joins, not by real shell rules.
+- A gist, https://gist.github.com/Mike111177/52e8207a612ef3b3ad278bc5d23ccf2a (page read; no licence stated): prints how cmd, PowerShell and bash split one line, by running them.
+
+What is still ours: saying before running what a given line becomes, for each shell including POSIX, and checking that in CI. Rank stays 2; the library must lead with predict and observe, not quoting.
+
+## Our own evidence, counted 2027-01-01
+
+Six kinds of failure are recorded in our repositories (text search of Markdown files; not a full count of incidents):
+
+1. Windows PowerShell 5.1 strips double quotes inside an argument (Curl tasks, Snippy recipes and reviews, Snip BL-575).
+2. Windows PowerShell 5.1 drops an empty argument (Snippy).
+3. `powershell -File` joins or re-quotes a list of arguments (Curl, Surl tasks).
+4. Git Bash rewrites arguments that look like paths (Surly, many files; Curl; Snip).
+5. cmd.exe also splits on comma, semicolon and equals (Curl, Surly).
+6. An unquoted path with spaces is split (Surl).
+
+Kind 4 is not among the planned targets. Add Git Bash (MSYS) to them.

@@ -1,17 +1,28 @@
 # Outline: Proving that a rewrite behaves like the original
 
-Update 2026-12-31: under the new rule the book is about our own side-by-side runner. Where this outline says a copyable harness, read that tool; its recipes have not yet been revised for it.
-
-Written 2026-12-31 by the Cookbook Acquisitions Editor. Working description, not a title; names are Stewart's.
+Written 2026-12-31, finished 2027-01-01 by the Cookbook Acquisitions Editor. Working description, not a title; names are Stewart's.
 Concept: `concepts/cookbook-rewrite-proof-tool.md`. This starts no book and no repository.
 
-## Verdict: NARROW, then go
+## Verdict: outline complete; do not start (concept held)
 
-Worth a book if it keeps to one thing: **command-line programs, compared from outside, by running both.**
-Leave out libraries compared in process, web services, general refactoring and how agents behave.
-Terminal screens get one recipe, not a part.
+The subject has enough distinct problems: 25 recipes, each resting on something in Curl or Snip. The software does not
+justify itself. behave (https://github.com/emirmrkaljevic/behave) already records and replays a command with its files,
+so a new runner would have little that users lack. Scope if revived: command-line programs, compared from outside.
 
-The concept's test was "are there enough distinct problems?". There are: the 25 recipes below each rest on something in Curl or Snip.
+## The software the book would be about
+
+New: a side-by-side runner. It runs the old and the new program on the same input and reports every difference a script
+can see. Size, estimated: small to medium. Nothing of it exists.
+
+| Part | What the runner must do beyond running both programs | behave, from its README and usage page |
+|---|---|---|
+| 1 | Fresh fixtures, compare output, exit code and files, refuse a wrong version of the original | Output, exit code and files seen; version pinning not seen |
+| 2 | Normalising rules, fixed order, bounded repeats, pipes, terminal screens | Normalisers seen; the rest not seen |
+| 3 | Bytes, line endings, sorting, numbers, seeds | Not checked |
+| 4 | Expected differences per platform and per build, listed upstream defects | Not seen |
+| 5 | Planted differences, "nothing compared" fails, a stale known-difference line fails, a ratchet | Stale-line failure not seen |
+
+"Not seen" is not "absent": behave was read, not run. Where the recipes below say harness, read this runner.
 
 ## Who it is for
 
@@ -32,7 +43,7 @@ Demand is unmeasured.
 Every recipe needs a small original, a rewrite, and a planted difference that CI must report by name.
 **None of these examples exist yet. No copyable harness exists yet.** "Draws on" is real material that was found, not finished text.
 
-Paths: `S/` is `Z:\repos\Snip\`, `C/` is `Z:\repos\Curl\`. ADRs are in `Documentation\Planning\Decisions\` of each.
+Paths: `S/` is `C:\repos\Snip\`, `C/` is `C:\repos\Curl\`. ADRs are in `Documentation\Planning\Decisions\` of each.
 `H/` is `S/Conformance/Harness/Snip.Conformance.UnitLibrary/`.
 `N/` is `C/Conformance/Differential/Curl.Conformance.Differential.UnitLibrary/`.
 
@@ -91,18 +102,19 @@ Paths: `S/` is `Z:\repos\Snip\`, `C/` is `Z:\repos\Curl\`. ADRs are in `Document
 Found and read:
 - Both harnesses (C and S), in C#. S has differential test projects for ripgrep, jq and others.
 - 20 curl defects that Curl deliberately does not copy, in one table.
-- 245 lines in Snip's known-differences list; 160 gap finding files in Curl.
+- 355 lines in Snip's known-differences list; 162 files in Curl's gap findings (counted 2027-01-01).
 - Both repositories are public on GitHub (checked 2026-12-31). Snip is MIT. Curl has its own curl-style notice.
 
 Read only in part: several ADRs above were read for their opening sections only. ADR-0013, ADR-0066 and ADR-0195 especially need a full read before writing.
 
 Does not exist, or not shown:
-- A small harness a reader can copy. Snip's is tied to Snip.
+- The runner, or any small harness a reader can copy. Snip's is tied to Snip.
 - All 25 self-contained examples.
-- Recipe 21's "fail when nothing was compared" and recipe 22's "stale line fails": no evidence either is enforced today.
+- Recipe 21's "fail when nothing was compared" and recipe 22's "stale line fails": a text search of Snip's harness code on 2027-01-01
+  found neither. `KnownDifferences.txt` is cited in test comments; no code that reads it was found. Both would be new work.
 - Whether either harness passes today was not run. Snip's latest "Integration tests" workflow on GitHub shows success (2026-12-31); by S ADR-0015 that alone does not show every comparison passed. Curl's differential tests run on demand (C ADR-0782).
 - No licence check for quoting the originals' output in a book.
-- `Z:\repos\Snippy` is the Snip cookbook. It was only searched for words, not read; check for overlap.
+- `C:\repos\Snippy` is the Snip cookbook. It was only searched for words, not read; check for overlap.
 
 ## Rivals checked
 
@@ -123,20 +135,19 @@ The free Anthropic post already states the basic idea. Ours has to be the worked
 
 ## Size
 
-5 parts, 25 recipes, one short chapter on setting up, one reusable harness. Each recipe is two tiny programs, a planted
+5 parts, 25 recipes, one short chapter on setting up, and the runner. Each recipe is two tiny programs, a planted
 difference and a CI check. Recipes 4, 10, 17, 18 and 25 cost most (downloads, several platforms, terminals).
 Upkeep: low for self-contained examples, higher for any that download a real tool.
 
 ## Main risks
 
-1. **The real cases may not shrink into small examples.** A toy version of a problem can look obvious. This is the biggest risk. Test: build recipes 6, 14 and 19 first; if they read as trivial, drop the book to a long article or a part of a porting book.
-2. Readers may think the free advice is enough (run both, diff).
-3. C# examples may narrow the audience.
+1. **The tool exists already.** See the verdict.
+2. The real cases may not shrink into small examples. Test first: recipes 6, 14 and 19.
+3. Readers may think the free advice is enough (run both, diff).
 4. Real defects and mistakes would be shown, including claims about curl's behaviour. Each must be re-measured, and Stewart decides what is shown.
 5. Upstream releases make statements go stale.
 
-## For Stewart, before any start
+## What would revive it
 
-- Narrow scope as above: yes or no.
-- Language of the examples and harness: C# (matches the evidence) or something more widely read.
-- May the book use Curl's and Snip's history, mistakes included.
+A need from our own ports that behave cannot meet, shown by trying behave on one Curl or Snip case. Not tried: it means
+running third-party code, and nothing is waiting on the answer. Nothing is asked of Stewart.

@@ -52,3 +52,8 @@ Tests that miss a path give grants too narrow for production. The book has to sa
 Cloud providers' own tools (access analysers); commercial database-security products; SQL Server and Oracle features that report used privileges (Oracle has privilege analysis, from memory, unread: read it before starting); publishers' catalogues.
 
 Rescored: gap 5 to 4 (rivals above).
+
+## Checked again 2027-01-01 (package registries)
+
+NuGet, npm, crates.io and GitHub searched for "least privilege grants", "least privilege database" and "privilege analyzer postgres"; one web search. PyPI has no search to query and was not searched. No tool found that derives grants from a test run.
+Nearest new finds, by description: Aspire helpers that grant fixed Azure SQL roles (NuGet); sequelize-grant-generator, which reads TypeScript code to write MariaDB grants (https://dev.to/ivao/from-typescript-to-sql-automatically-granting-db-permissions-without-losing-your-mind-2am3 , page read; licence not stated). Neither does what ours would. Rank 1 stands.

@@ -17,5 +17,6 @@ If the predictor cannot match the real shell on these three, stop.
 2. POSIX shells
 3. cmd.exe and batch files
 4. PowerShell, old and new
+   Also Git Bash (MSYS), which rewrites arguments that look like paths: recorded in Surly, Curl and Snip.
 5. Crossing boundaries (CI files, ssh, containers, scheduled tasks, agent tool calls)
 6. Building command lines safely from code

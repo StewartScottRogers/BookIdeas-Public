@@ -54,3 +54,7 @@ GitHub licence fields for Snip's neighbours above; Snip's LICENSE.txt; one web s
 ## Not checked
 
 What scrut, behave and difftest do beyond their descriptions; whether the harness separates cleanly from Snip; demand.
+
+## Outline finished 2027-01-01
+
+`outlines/rewrite-proof-tool.md` now describes our runner and what behave was and was not seen to do. Still Held.

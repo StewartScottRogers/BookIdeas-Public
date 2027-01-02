@@ -52,3 +52,7 @@ Rivals are near. A newer tool, Monastery, scripts sessions against PostgreSQL, M
 ## Not checked
 
 Monastery's code; how each engine reports a blocked session; demand.
+
+## Registry search 2027-01-01
+
+NuGet, npm, crates.io and GitHub searched for "isolation tester sessions": nothing relevant. The wording was narrow, so this adds little. Standing unchanged, rank 3.

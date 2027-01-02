@@ -13,6 +13,7 @@ Starting tests; revise them from what is learned. Revised 2026-12-31.
 4. **Not a repeat.** Reject what repeats a company book. Say whether it complements or competes with one.
 5. **Rivals.** Name what was found and how ours differs, or say nothing was searched. "No result" is not "no rival". Look for free runnable repositories as well as books (Hermitage, https://github.com/ept/hermitage, nearly matches one concept here).
    - Search the package registry (NuGet, PyPI, npm, crates) and GitHub, and read the nearest rival's page, before marking a concept Recommended. (2027-01-01, Cookbook Acquisitions Editor: one web search missed a .NET port of ftfy that NuGet showed at once, https://azuresearch-usnc.nuget.org/query?q=mojibake ; behave's README removed most of a rank 1 concept, https://github.com/emirmrkaljevic/behave .)
+   - Search for the job under its other verbs too. (2027-01-01, Cookbook Acquisitions Editor: searches for "splitting" a command line missed winquote, which a registry search for "quoting" showed, https://github.com/pollenjp/winquote .)
 6. **Work and upkeep.** Effort to write, and to keep true as the tools change.
 7. **What it reveals.** Private records or methods it would make public; that is Stewart's call.
 8. **Enough for a book.** An outline to first-level headings before Stewart is asked to start it.
