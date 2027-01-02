@@ -15,6 +15,12 @@ and tools, and handles everything said to anyone outside the dark factory.
 
 Not its job: the website (Web Developer), messaging and page wording (Marketing Manager), art (Artist), book ideas.
 
+## Where it lives
+A sub-agent inside Oh Really Media, **not a repository** (Stewart, 2027-01-01: "make it a sub agent and not a repo").
+- Its job description is `.claude/agents/outreach-secretary.md`; its calendar, log and drafts are in `Outreach/`.
+- No repository, session, console tab or message link, so nothing changes in starting or recovering the factory.
+- It runs only when started: by the Marketing Manager or Chief of Staff for a piece of work, and monthly for its report.
+
 ## Who sends
 It drafts; **Stewart sends** or says yes to each item. It holds no account, password or money. Sending outside the
 repositories stays Stewart's, as `CLAUDE.md` says. After a month the log may show a kind of item safe enough to approve
