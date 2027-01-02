@@ -1,0 +1,9 @@
+- [Dark factory start scripts](dark-factory-start-scripts.md) — hrdrClaudeNative.cmd in each repository
+- [Repository list](repository-list.md) — the fourteen repositories, folders and roles
+- [Recovery install list](recovery-install-list.md) — what a new or stale computer needs for the dark factory
+- [Factory machine is a VM](factory-machine-vm.md) — 32 GB since 2027-01-01; Sandbox needs nested virtualization
+- [Factory disk limit](factory-disk-limit.md) — nine busy sessions can fill C:; limit lanes, watch free space
+- [Read before handled](read-before-handled.md) — never bulk-close messages from a fresh check
+- [Warn before alerts](warn-before-alerts.md) — no Defender alerts or scary dialogs without telling Stewart first
+- [Restart after disk upgrade](restart-after-disk-2027-01-01.md) — first jobs after the 2027-01-01 shutdown
+- [Numbered choices](numbered-choices.md) — offer a numbered list to pick from; do the work myself
