@@ -1,6 +1,6 @@
 # Proposal: Outreach Secretary
 
-2027-01-01. Status: **proposed, waiting for Stewart**. His words: "I think the \"Marketing manager\" nneds to hire a
+2027-01-01. Status: **approved by Stewart, 2027-01-01** ("approve the Outreach Secretary"). His words: "I think the \"Marketing manager\" nneds to hire a
 outreach secretary to manage all communication outside the dark factory."
 
 ## The job
